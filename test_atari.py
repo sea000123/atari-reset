@@ -65,3 +65,5 @@ if __name__ == '__main__':
     args = parser.parse_args()
 
     test(args.game, args.num_timesteps, args.policy, args.load_path, args.save_path, args.noops, args.sticky, args.epsgreedy)
+
+# python test_atari.py --load_path=model/003100 --num_timesteps=1000000

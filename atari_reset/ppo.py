@@ -260,7 +260,7 @@ def learn(policy, env, nsteps, total_timesteps, ent_coef=1e-4, lr=1e-4,
             if save_interval and (update % save_interval == 0 or update == 1) and not test_mode:
                 savepath = osp.join(osp.join(save_path, game_name), '%.6i'%update)
                 print('Saving to', savepath)
-                model.save(savepath)
+                model.save(savepath) # save model
 
     env.close()
 
